@@ -20,7 +20,10 @@
     "seed": "tsx scripts/seed.ts",
     "cli": "tsx scripts/cli.ts",
     "ai-cost": "tsx scripts/cli.ts",
-    "clean": "rm -rf node_modules packages/*/dist packages/*/node_modules apps/*/dist apps/*/node_modules apps/dashboard/dist"
+    "clean": "rm -rf node_modules packages/*/dist packages/*/node_modules apps/*/dist apps/*/node_modules apps/dashboard/dist",
+    "build:packages": "tsc -b",
+    "prebuild": "npm run build:packages",
+    "pretest": "npm run build:packages"
   },
   "devDependencies": {
     "@types/node": "^22.10.1",
