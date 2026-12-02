@@ -10,3 +10,7 @@ yarn-error.log*
 .DS_Store
 *.tsbuildinfo
 coverage/
+
+# Next.js generated output
+.next/
+next-env.d.ts
