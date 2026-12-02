@@ -5,7 +5,7 @@
 **Open-source AI usage, cost, latency, and model observability for developers.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-emerald.svg)](https://opensource.org/licenses/MIT)
-[![Node: >=20.0.0](https://img.shields.io/badge/Node->=20.0.0-blue.svg)](https://nodejs.org/)
+[![Node: >=20.19.0](https://img.shields.io/badge/Node->=20.19.0-blue.svg)](https://nodejs.org/)
 [![TypeScript: 5.7](https://img.shields.io/badge/TypeScript-5.7-3178C6.svg)](https://www.typescriptlang.org/)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED.svg)](https://www.docker.com/)
 

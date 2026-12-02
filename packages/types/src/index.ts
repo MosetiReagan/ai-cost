@@ -38,7 +38,7 @@ export const AIRequestUsageSchema = z.object({
   statusCode: z.number().int().default(200),
   status: z.enum(['success', 'error']),
   errorMessage: z.string().optional(),
-  tags: z.record(z.string()).optional(),
+  tags: z.record(z.string(), z.string()).optional(),
   userId: z.string().optional(),
   environment: z.string().optional().default('production'),
   timestamp: z.coerce.date().default(() => new Date()),
