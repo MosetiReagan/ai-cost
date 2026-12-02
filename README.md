@@ -55,7 +55,7 @@ graph TD
 ### Option 1: Docker Compose (Production Ready)
 
 ```bash
-git clone https://github.com/your-username/ai-cost.git
+git clone https://github.com/MosetiReagan/ai-cost.git
 cd ai-cost
 docker compose up -d
 ```
@@ -67,7 +67,7 @@ Open **`http://localhost:3000`** to view your dashboard.
 No Docker or PostgreSQL daemon required! AI Cost includes an embedded WebAssembly PostgreSQL engine (`PGlite`) out of the box for zero-dependency local runs.
 
 ```bash
-git clone https://github.com/your-username/ai-cost.git
+git clone https://github.com/MosetiReagan/ai-cost.git
 cd ai-cost
 npm install
 npm run seed      # Seeds 30 days of realistic multi-provider telemetry
