@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@ai-cost/types": "*",
-    "@electric-sql/pglite": "^0.2.14",
+    "@electric-sql/pglite": "^0.6.1",
     "pg": "^8.13.1"
   },
   "devDependencies": {
